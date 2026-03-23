@@ -1,0 +1,30 @@
+body {
+  font: sans-serif;
+}
+
+a {
+  color: green;
+  text-decoration: none;
+}
+
+a:hover {
+  color: yellowgreen;
+}
+
+img {
+  border: 2px solid slategray;
+  border-radius: 10px;
+  corner-shape: round;
+}
+
+table {
+  text-align: left;
+}
+
+table tr:nth-child(even) {
+  background-color: lightgray;
+}
+
+li {
+  list-style-type: alpha;
+}
